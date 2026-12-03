@@ -40,40 +40,6 @@ body.obs #panel{display:none}
 .chip em{font-style:normal;min-width:40px}
 @keyframes shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-#panel{display:none}
-.ov{position:relative;z-index:1;width:100%;max-width:1000px;text-align:center;color:#eadfe3;--bone:#eadfe3}
-.title{font-family:'Creepster',cursive;font-size:clamp(20px,3.4vw,34px);letter-spacing:.14em;color:#ff2a3d;text-shadow:0 0 8px #ff2a3d99,0 0 22px #8a0014,2px 2px 0 #000;padding:0 18px 4px;animation:flick 5s infinite}
-.bar{display:grid;grid-template-columns:auto 1fr var(--gap,240px) 1fr auto;align-items:stretch;filter:drop-shadow(0 6px 16px #000c)}
-.gap{background:transparent}
-.team,.sc{position:relative;background:linear-gradient(180deg,#160609,#050205);border-top:2px solid var(--c);border-bottom:2px solid var(--c);box-shadow:inset 0 0 24px #000,0 0 14px color-mix(in srgb,var(--c) 45%,transparent)}
-.team::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 120% at 20% 100%,color-mix(in srgb,var(--c) 35%,transparent),transparent 70%),radial-gradient(ellipse 50% 100% at 80% 0,#ffffff0d,transparent 70%);background-size:200% 100%;animation:fog 9s ease-in-out infinite alternate}
-.team::after,.sc::after{content:"";position:absolute;left:0;right:0;top:100%;height:30px;pointer-events:none;background:
- radial-gradient(circle at 50% 100%,var(--c) 0 3px,transparent 4px) 10% 22px/7px 7px no-repeat,
- linear-gradient(var(--c),var(--c)) 10% 0/3px 20px no-repeat,
- radial-gradient(circle at 50% 100%,var(--c) 0 3px,transparent 4px) 38% 12px/7px 7px no-repeat,
- linear-gradient(var(--c),var(--c)) 38% 0/3px 11px no-repeat,
- radial-gradient(circle at 50% 100%,var(--c) 0 3px,transparent 4px) 66% 26px/7px 7px no-repeat,
- linear-gradient(var(--c),var(--c)) 66% 0/3px 24px no-repeat,
- radial-gradient(circle at 50% 100%,var(--c) 0 3px,transparent 4px) 88% 9px/7px 7px no-repeat,
- linear-gradient(var(--c),var(--c)) 88% 0/3px 8px no-repeat;animation:drip 4s ease-in-out infinite alternate;transform-origin:top}
-.sc::after{background:
- radial-gradient(circle at 50% 100%,var(--c) 0 3px,transparent 4px) 50% 18px/7px 7px no-repeat,
- linear-gradient(var(--c),var(--c)) 50% 0/3px 15px no-repeat}
-.a,.sc.l{--c:var(--ca)}
-.b,.sc.r{--c:var(--cb)}
-.team{display:flex;align-items:center;min-height:70px;padding:0 22px;font-weight:800;font-size:clamp(14px,2.8vw,28px);text-transform:uppercase;letter-spacing:.12em;white-space:nowrap}
-.team span{position:relative;z-index:1;overflow:hidden;text-overflow:ellipsis;color:var(--bone);text-shadow:0 0 10px var(--c),2px 0 0 #ff003c55,-2px 0 0 #00e5ff33;animation:glitch 6s infinite steps(1)}
-.a{justify-content:flex-start;border-left:2px solid var(--c)}
-.b{justify-content:flex-end;border-right:2px solid var(--c)}
-.sc{display:flex;align-items:center;justify-content:center;min-width:72px;padding:0 14px;font-family:'Creepster',cursive;font-size:clamp(30px,5.6vw,54px);color:#fff;text-shadow:0 0 6px var(--c),0 0 20px var(--c);animation:flick 4s infinite}
-.sc.l{border-left:2px solid var(--c)}
-.sc.r{border-right:2px solid var(--c)}
-.sub{display:inline-block;margin-top:30px;padding:2px 22px;font-weight:600;font-size:13px;letter-spacing:.35em;text-transform:uppercase;color:#bda9b0;background:#050205cc;border:1px solid #ffffff1f}
-@keyframes flick{0%,18%,22%,62%,64%,100%{opacity:1}20%{opacity:.35}63%{opacity:.55}}
-@keyframes fog{from{background-position:0 0}to{background-position:100% 0}}
-@keyframes drip{from{transform:scaleY(.8)}to{transform:scaleY(1.08)}}
-@keyframes glitch{0%,93%,100%{transform:none}94%{transform:translateX(-3px)}96%{transform:translateX(3px) skewX(-6deg)}98%{transform:translateX(-1px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 #panel{max-width:760px;margin:20px auto;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:14px;font-family:system-ui,sans-serif}
 #panel h2{margin:0 0 12px;font-size:20px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
